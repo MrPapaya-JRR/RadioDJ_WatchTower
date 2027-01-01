@@ -1,4 +1,9 @@
-# RadioDJ Track History List Maker v1.23
+# RadioDJ WatchTower v1.35
+
+<img width="1600" height="1152" alt="RadioDJ_WatchTower_qgwAr9WJaU" src="https://github.com/user-attachments/assets/d5b0a7c1-1ec4-425e-8fb6-a7dd7444d480" />
+
+The name has changed. An updated version with the new features will be ready for release soon.
+
 
 A Windows companion utility for **RadioDJ v2.0.4.8 or newer**. It monitors RadioDJ's Now Playing file, identifies newly played tracks, and maintains both a recent-play list and a persistent track history.
 
